@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T12:30:02.854923+00:00",
+  "generated_at": "2026-12-04T13:30:02.606726+00:00",
   "job_roles": [
     {
       "id": 20,
@@ -290,18 +290,5 @@
       "description": "Welding Engineer\r\nJob Description\r\n\r\nDepartment: Electrical Controls\r\nReports to: Controls Lead\r\nDirect Reports: N/A \r\nDate Created: 11/8/22\r\n\r\nSUMMARY\r\n\r\nThis position will lead plant activities in regards to welding implementation from both a new product development and sustaining standpoint along with providing plant engineering / controls builds support in the integration, calibration, design, and testing of PLC-based control systems.  Also provides advanced technical, analytical, problem solving and validation support to welding process/components & electrical/automated systems throughout the manufacturing plant.\r\n\r\nESSENTIAL FUNCTIONS\r\nPersonnel Responsibilities\r\n\u2022\tAbility to work effectively as a member of the engineering team\r\nQuality, Delivery, Productivity, and Continuous Improvement Responsibilities\r\n\u2022\tInvestigate welding related products/processes to improve product design and increase productivity\r\n\u2022\tTroubleshoot welding issues and provide root cause analysis and counter measure / corrective actions\r\n\u2022\tDevelop standards, materials, weld joint design and welding processes\r\n\u2022\tDesign welded parts, assemblies and fixturing as well as specify capital equipment / software needs to support welding operation\r\n\u2022\tRepairs welding equipment as needed when applicable\r\n\u2022\tPLC Programming (Ladder Logic) on a variety of platforms- Allen Bradley, Automation Direct / Koyo Processors\r\n\u2022\tInterprets electrical schematics, mechanical drawings, blueprints and layouts\r\n\u2022\tPerforms system evaluations and automation system programming support for all plant manufacturing operations\r\n\u2022\tPerforms root-cause analysis, troubleshoot, repair and maintain mechanical and electrical equipment.  May also include networked and complex integrated systems\r\n\u2022\tSupport upgrading of existing equipment and integration of existing equipment and new automation\r\n\u2022\tProject Management / tracking of both internal and external new/update machine builds\r\nSafety Responsibilities\r\n\u2022\tReviews and modifies existing equipment as required to meet safety and ergonomic requirements\r\n\u2022\tReports unsafe conditions and injuries to the immediate supervisor\r\n\u2022\tRefrains from any unsafe act that might endanger themselves or a co-worker\r\n\u2022\tUses all safety devices provided for protection and complies with existing policies\r\n\u2022\tWorks according to good safety practices as posted, instructed and discussed\r\n\u2022\tAdhere to all ISO 14001/TS 16949 requirements and safety regulations\r\n\r\nDuties stated are not intended to be all inclusive and may require some temporary or miscellaneous work assignments as requested by their supervisor or other management.\r\n\r\n\r\nSKILLS REQUIRED \r\n\u2022\tAbility to accurately interpret programming code (both welding software and PLC)\r\n\u2022\tAbility to read and interpret: electrical schematics, mechanical drawings, blueprints and layout\r\n\u2022\tAbility to work independently or as part of a team depending on project needs\r\n\u2022\tDemonstrated excellent welding and electro/mechanical aptitude\r\n\u2022\tDemonstrated excellent communication skills, both oral and written\r\n\u2022\tAbility to perform root cause analysis, troubleshoot, repair and maintain welding and other electro/mechanical equipment\r\n\u2022\tAbility to handle conflicting deadlines and breaks in routine\r\nRepresentation of Tube Fab\u2019s values\r\n\u2022\tQuality: Pursuing excellence in everything we do.\r\n\u2022\tIntegrity: Doing what we say and treating others how we want to be treated.\r\n\u2022\tInnovation: Passionate about developing better methods for tomorrow. \r\n\u2022\tService: Daily earning the trust of our customer, co-workers, and community. \r\n \r\n \r\nEDUCATION + KNOWLEDGE REQUIREMENTS\r\n\u2022\tKnowledge of AutoCAD / AutoCAD Electrical software preferred\r\n\u2022\tBachelor\u2019s Degree in Engineering or successful completion of trade school program preferred\r\n\u2022\tKnowledge of Microsoft Excel, Word, Project and PowerPoint\r\n\r\nEXPERIENCE REQUIREMENTS\r\n\u2022\t1-2 years engineering training or experience required \r\n\r\nPHYSICAL REQUIREMENTS \r\n\u2022\tRequired to sit for extended periods of time without leaving the work area\r\n\u2022\tAbility to coordinate the eyes, hands and feet with each other in response to visual stimuli\r\n\r\n\r\nReasonable accommodations are available to candidates and employees who need them.\r\n\r\nTube Fab Roman Engineering is an equal opportunity employer."
     }
   ],
-  "openings": [
-    {
-      "public_id": "REQ-2026-0001",
-      "title": "cUTTING",
-      "job_role": {
-        "id": 24,
-        "name": "Cutting Production Operator",
-        "slug": "cutting-production-operator"
-      },
-      "openings_count": 1,
-      "remaining_vacancies": 1,
-      "created_at": "2026-12-01T16:19:49.928674+00:00"
-    }
-  ]
+  "openings": []
 }
